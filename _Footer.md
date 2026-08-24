@@ -1,1 +1,1 @@
-thanks for endjoin
+thanks for enjoin
